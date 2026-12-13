@@ -172,6 +172,7 @@ else{const st=performance.now(),D=1600;let fin=false;
  const PK=(DATA.plakate||[]).filter(p=>p&&p.bild&&(!p.bis||pd(String(p.bis).slice(0,10))>=t0));
  if(!PK.length){sec.style.display='none';return}
  row.innerHTML=PK.map((p,k)=>`<button class="igp fade" type="button" data-src="${esc(p.bild)}" data-alt="${esc(p.titel||'Plakat')}" style="transition-delay:${k*60}ms"><img src="${esc(p.bild)}" alt="${esc(p.titel||'Plakat ELEVEN')}" loading="lazy" decoding="async">${p.titel?`<span class="igc">${esc(p.titel)}</span>`:''}</button>`).join('');
+ observeNew(row);bindHover();
  const bi=box.querySelector('img');
  row.addEventListener('click',e=>{const b=e.target.closest('button[data-src]');if(!b)return;bi.src=b.dataset.src;bi.alt=b.dataset.alt;box.showModal()});
  box.addEventListener('click',()=>box.close());
