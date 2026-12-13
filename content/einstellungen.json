@@ -1,0 +1,44 @@
+{
+  "oeffnungszeiten": [
+    {
+      "tag": "Di",
+      "von": "17",
+      "bis": "1"
+    },
+    {
+      "tag": "Do",
+      "von": "17",
+      "bis": "1"
+    },
+    {
+      "tag": "Fr",
+      "von": "21",
+      "bis": "5"
+    },
+    {
+      "tag": "Sa",
+      "von": "21",
+      "bis": "5"
+    }
+  ],
+  "laufband": [
+    {
+      "titel": "GEWINNSPIEL",
+      "text": "3x Gästeliste und 50 € Getränkekarte für den Sin City Rave, bis 18.12. um 20 Uhr"
+    },
+    {
+      "titel": "NEU",
+      "text": "Jetzt auch dienstags und donnerstags geöffnet"
+    },
+    {
+      "titel": "NEU",
+      "text": "Im ehemaligen Legends Pub, Erzbergerstraße 14"
+    },
+    {
+      "titel": "INSTAGRAM",
+      "text": "Folge @eleven.singen für alle Partys"
+    }
+  ],
+  "programm_hinweis": "Silvester und Januar: Programm folgt auf Instagram.",
+  "instagram_feed_id": ""
+}

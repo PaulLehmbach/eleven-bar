@@ -1,0 +1,252 @@
+# Editor für eleven-bar.com  ->  https://eleven-bar.com/admin
+backend:
+  name: github
+  repo: PaulLehmbach/eleven-bar
+  branch: main
+  base_url: https://api.netlify.com
+  commit_messages:
+    update: 'Editor: {{collection}} „{{slug}}“ geändert'
+    uploadMedia: 'Editor: Bild {{path}} hochgeladen'
+locale: de
+site_url: https://eleven-bar.com
+display_url: https://eleven-bar.com
+logo_url: https://eleven-bar.com/icon-512.png
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+- name: website
+  label: Website
+  editor:
+    preview: false
+  files:
+  - name: partys
+    label: Partys & Termine
+    file: content/partys.json
+    description: Neue Party = oben auf „Partys hinzufügen“. Die nächste Party (Datum in der Zukunft) erscheint automatisch ganz oben, mit Countdown. Vergangene Partys rutschen von selbst nach unten.
+    fields:
+    - name: partys
+      label: Partys
+      label_singular: Party
+      widget: list
+      summary: '{{fields.datum}} · {{fields.titel}}'
+      add_to_top: true
+      fields:
+      - name: datum
+        label: Datum
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD.MM.YYYY
+        time_format: false
+        picker_utc: true
+      - name: titel
+        label: Name der Party
+        widget: string
+        hint: z. B. Sin City Rave oder Ü30 Party · DJ Cetin
+      - name: kategorie
+        label: Musik / Kategorie (kleines Schild)
+        widget: string
+        required: false
+        hint: z. B. Hard Techno oder Groove · Bounce · Tek
+      - name: farbe
+        label: Farbe
+        widget: select
+        options: &id001
+        - label: Pink
+          value: pink
+        - label: Lila
+          value: lila
+        - label: Gelb
+          value: gelb
+        - label: Türkis
+          value: tuerkis
+        - label: Orange
+          value: orange
+        - label: Weiß
+          value: weiss
+        - label: Rot
+          value: rot
+        - label: Grün
+          value: gruen
+        - label: Blau
+          value: blau
+        default: pink
+      - name: flyer
+        label: Flyer
+        widget: image
+        required: false
+        hint: Hochformat (z. B. Insta-Story-Flyer). Erscheint bei „Nächste Party“.
+      - name: einlass
+        label: Einlass (Uhrzeit)
+        widget: string
+        required: false
+        hint: z. B. 21:00
+      - name: start
+        label: Start (Uhrzeit)
+        widget: string
+        required: false
+      - name: alter
+        label: Alter
+        widget: string
+        required: false
+        hint: z. B. 18+ oder ab 30
+      - name: preis
+        label: Preis
+        widget: string
+        required: false
+        hint: z. B. Abendkasse 10 €
+      - name: zitat
+        label: Spruch / Slogan
+        widget: string
+        required: false
+      - name: extra
+        label: Extra-Info (z. B. Gewinnspiel)
+        widget: text
+        required: false
+      - name: genres
+        label: Genres
+        widget: list
+        required: false
+        hint: 'Mit Komma trennen: Groove, Bounce, Tek'
+      - name: djs
+        label: Line-up / DJs
+        label_singular: DJ
+        widget: list
+        required: false
+        summary: '{{fields.name}}'
+        fields:
+        - name: name
+          label: DJ-Name
+          widget: string
+        - name: info
+          label: Info (z. B. Berlin, local, Resident)
+          widget: string
+          required: false
+      - name: countdown_text
+        label: Text beim Countdown
+        widget: string
+        required: false
+        hint: z. B. Sound und Licht von Best Sound & Vibe
+  - name: plakate
+    label: Plakate
+    file: content/plakate.json
+    description: Plakate und Flyer hochladen. Sie erscheinen im Bereich „An der Wand.“. Mit Datum „Anzeigen bis“ verschwindet ein Plakat danach von selbst. Reihenfolge per Ziehen.
+    fields:
+    - name: plakate
+      label: Plakate
+      label_singular: Plakat
+      widget: list
+      add_to_top: true
+      summary: '{{fields.titel}}'
+      fields:
+      - name: bild
+        label: Plakat / Flyer
+        widget: image
+        hint: JPG oder PNG, am besten Hochformat.
+      - name: titel
+        label: Titel
+        widget: string
+        required: false
+        hint: z. B. Sin City Rave – Sa 19.12.
+      - name: bis
+        label: Anzeigen bis (optional)
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD.MM.YYYY
+        time_format: false
+        picker_utc: true
+        required: false
+  - name: formate
+    label: Partyreihen (Karten mit Flyer)
+    file: content/formate.json
+    description: Die Karten mit Flyer und Schallplatte im Bereich „Deine Nacht, dein Sound.“ Reihenfolge per Ziehen ändern.
+    fields:
+    - name: formate
+      label: Partyreihen
+      label_singular: Partyreihe
+      widget: list
+      summary: '{{fields.titel}}'
+      fields:
+      - name: titel
+        label: Name
+        widget: string
+      - name: text
+        label: Kurzbeschreibung
+        widget: text
+      - name: hinweis
+        label: Termin-Hinweis
+        widget: string
+        required: false
+        hint: 'z. B. Nächster Termin: Sa 19.12. oder Zuletzt: Sa 05.12.'
+      - name: farbe
+        label: Farbe
+        widget: select
+        options: *id001
+        default: pink
+      - name: flyer
+        label: Flyer
+        widget: image
+        required: false
+      - name: ausschnitt
+        label: Flyer-Ausschnitt
+        widget: select
+        default: mitte
+        options:
+        - label: Oben
+          value: oben
+        - label: Mitte
+          value: mitte
+        - label: Unten
+          value: unten
+  - name: einstellungen
+    label: Öffnungszeiten, Laufband & Instagram
+    file: content/einstellungen.json
+    fields:
+    - name: oeffnungszeiten
+      label: Öffnungszeiten
+      label_singular: Öffnungstag
+      widget: list
+      summary: '{{fields.tag}} {{fields.von}} bis {{fields.bis}} Uhr'
+      hint: Ein Eintrag pro Tag. Gleiche Zeiten werden automatisch zusammengefasst (Di & Do 17 bis 1).
+      fields:
+      - name: tag
+        label: Tag
+        widget: select
+        options:
+        - Mo
+        - Di
+        - Mi
+        - Do
+        - Fr
+        - Sa
+        - So
+      - name: von
+        label: Von (Uhr)
+        widget: string
+        hint: z. B. 17 oder 21
+      - name: bis
+        label: Bis (Uhr)
+        widget: string
+        hint: z. B. 1 oder 5
+    - name: laufband
+      label: Laufband oben
+      label_singular: Laufband-Text
+      widget: list
+      summary: '{{fields.titel}}: {{fields.text}}'
+      hint: Die nächste Party und die Öffnungszeiten stehen automatisch drin.
+      fields:
+      - name: titel
+        label: Fett (z. B. NEU, GEWINNSPIEL)
+        widget: string
+      - name: text
+        label: Text
+        widget: string
+    - name: programm_hinweis
+      label: Hinweis im Programm
+      widget: string
+      required: false
+      hint: 'z. B. Silvester und Januar: Programm folgt auf Instagram. Leer lassen = kein Hinweis.'
+    - name: instagram_feed_id
+      label: Instagram-Feed (Behold Feed-ID oder Feed-Link)
+      widget: string
+      required: false
+      hint: Von behold.so, z. B. https://feeds.behold.so/AbC123xyz

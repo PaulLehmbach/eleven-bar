@@ -1,0 +1,101 @@
+{
+  "partys": [
+    {
+      "datum": "2026-12-19",
+      "titel": "Sin City Rave",
+      "kategorie": "Groove · Bounce · Tek",
+      "farbe": "pink",
+      "einlass": "21:00",
+      "start": "22:00",
+      "alter": "18+",
+      "preis": "Abendkasse 10 €",
+      "zitat": "„Die Sünde lauert vor der Tür. Wir öffnen sie um 21 Uhr.“",
+      "extra": "Gewinnspiel auf Instagram: 3x Gästeliste und eine 50-€-Getränkekarte. Mitmachen bis Fr 18.12., 20 Uhr.",
+      "genres": [
+        "Groove",
+        "Hard Groove",
+        "Dark Groove",
+        "Bounce",
+        "Hard Bounce",
+        "Raw",
+        "Hypnotic",
+        "Tek"
+      ],
+      "djs": [
+        {
+          "name": "DYNAMIKE / LOST.DIR",
+          "info": "Best Sound & Vibe, Resident"
+        },
+        {
+          "name": "TCHNDVL",
+          "info": "Berlin"
+        },
+        {
+          "name": "OBLITERA",
+          "info": "GP"
+        },
+        {
+          "name": "BAROPHIL",
+          "info": "local"
+        },
+        {
+          "name": "ANALYTICZ",
+          "info": "local"
+        },
+        {
+          "name": "CarmenOhneErbarmen",
+          "info": "GP"
+        },
+        {
+          "name": "MEXICO",
+          "info": "GP"
+        }
+      ],
+      "countdown_text": "Sound und Licht von Best Sound & Vibe",
+      "flyer": "/assets/img/flyer-sin-city-rave.webp"
+    },
+    {
+      "datum": "2026-12-12",
+      "titel": "Nikolaus Party · DJ Cetin",
+      "kategorie": "Nikolaus",
+      "farbe": "weiss",
+      "einlass": "22:00",
+      "flyer": "/assets/img/flyer-nikolaus-party.webp"
+    },
+    {
+      "datum": "2026-12-05",
+      "titel": "Sektor 78",
+      "kategorie": "Hard Techno",
+      "farbe": "lila",
+      "alter": "18+",
+      "preis": "Nur Abendkasse 10 €",
+      "flyer": "/assets/img/flyer-sektor-78.webp"
+    },
+    {
+      "datum": "2026-11-21",
+      "titel": "Ü30 Party · DJ Cetin Baygin",
+      "kategorie": "Ü30",
+      "farbe": "gelb",
+      "einlass": "22:00",
+      "alter": "ab 30",
+      "flyer": "/assets/img/flyer-ue30-party.webp"
+    },
+    {
+      "datum": "2026-11-20",
+      "titel": "2000er & 90er Music",
+      "kategorie": "2000er & 90er",
+      "farbe": "tuerkis",
+      "einlass": "22:00",
+      "preis": "Abendkasse 5 €",
+      "flyer": "/assets/img/flyer-2000er-90er.webp"
+    },
+    {
+      "datum": "2026-10-17",
+      "titel": "Ladies Night",
+      "kategorie": "Ladies Night",
+      "farbe": "orange",
+      "einlass": "23:00",
+      "flyer": "/assets/img/flyer-ladies-night.webp"
+    }
+  ]
+}

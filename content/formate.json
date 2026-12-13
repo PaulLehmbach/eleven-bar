@@ -1,0 +1,52 @@
+{
+  "formate": [
+    {
+      "titel": "Sin City Rave",
+      "text": "Groove, Hard Groove, Bounce und Tek. Sound und Lightshow von Best Sound & Vibe.",
+      "hinweis": "Nächster Termin: Sa 19.12.",
+      "farbe": "pink",
+      "flyer": "/assets/img/flyer-sin-city-rave.webp",
+      "ausschnitt": "mitte"
+    },
+    {
+      "titel": "Nikolaus Party",
+      "text": "Mützen auf, Party-Hits an. DJ Cetin an den Decks, ab 22 Uhr geöffnet.",
+      "hinweis": "Zuletzt: Sa 12.12.",
+      "farbe": "weiss",
+      "flyer": "/assets/img/flyer-nikolaus-party.webp",
+      "ausschnitt": "oben"
+    },
+    {
+      "titel": "Sektor 78",
+      "text": "Hard Techno, Bounce und Schranz. Keine halben Sachen. Nur Abendkasse, 10 €, ab 18.",
+      "hinweis": "Zuletzt: Sa 05.12.",
+      "farbe": "lila",
+      "flyer": "/assets/img/flyer-sektor-78.webp",
+      "ausschnitt": "mitte"
+    },
+    {
+      "titel": "Ü30 Party",
+      "text": "Gute Drinks, coole Leute, Einlass ab 30. Mit DJ Cetin Baygin.",
+      "hinweis": "Zuletzt: Sa 21.11.",
+      "farbe": "gelb",
+      "flyer": "/assets/img/flyer-ue30-party.webp",
+      "ausschnitt": "oben"
+    },
+    {
+      "titel": "2000er & 90er Music",
+      "text": "Die Hits von damals mit DJ Mario Marcone und DJ Josi, 22 bis 5 Uhr.",
+      "hinweis": "Zuletzt: Fr 20.11.",
+      "farbe": "tuerkis",
+      "flyer": "/assets/img/flyer-2000er-90er.webp",
+      "ausschnitt": "oben"
+    },
+    {
+      "titel": "Ladies Night",
+      "text": "Die Nacht für euch und eure Mädels. Beginn 23 Uhr.",
+      "hinweis": "Zuletzt: Sa 17.10.",
+      "farbe": "orange",
+      "flyer": "/assets/img/flyer-ladies-night.webp",
+      "ausschnitt": "oben"
+    }
+  ]
+}
