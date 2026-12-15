@@ -18,7 +18,7 @@ for (const o of data.einstellungen.oeffnungszeiten || []) {
 }
 html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (m, j) => { const ld = JSON.parse(j); ld.openingHoursSpecification = groups; return `<script type="application/ld+json">${JSON.stringify(ld)}</script>`; });
 // Cache-Busting für CSS/JS
-const bust = s => { for (const f of ['assets/css/site.css', 'assets/js/site.js']) {
+const bust = s => { for (const f of ['assets/css/site.css', 'assets/js/site.js', 'assets/js/consent.js']) {
   const h = createHash('sha1').update(readFileSync(new URL('../' + f, import.meta.url))).digest('hex').slice(0, 8);
   s = s.replace(new RegExp('/' + f.replace(/[.]/g, '\\.') + '(\\?v=[0-9a-f]+)?', 'g'), `/${f}?v=${h}`);
 } return s; };
