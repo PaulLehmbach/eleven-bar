@@ -180,13 +180,13 @@ else{const st=performance.now(),D=1600;let fin=false;
 /* Instagram-Feed (Behold). Feed-ID kommt aus den Einstellungen im Editor */
 const BEHOLD_FEED_ID=(ES.instagram_feed_id||'').trim().replace(/^https?:\/\/feeds\.behold\.so\//,'').replace(/\/.*$/,'');
 (()=>{const row=$('#igrow'),box=$('#igload'),btn=$('#igbtn');if(!row||!BEHOLD_FEED_ID)return;
- const KEY='eleven-ig-ok';
  const ago=d=>{const s=(Date.now()-new Date(d))/864e5;return s<1?'Heute':s<2?'Gestern':s<7?`Vor ${Math.floor(s)} Tagen`:new Date(d).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'})};
  const load=async()=>{try{const r=await fetch('https://feeds.behold.so/'+BEHOLD_FEED_ID);if(!r.ok)throw 0;const j=await r.json();const ps=(j.posts||[]).slice(0,9);if(!ps.length)return;
   row.innerHTML=ps.map((p,k)=>{const sz=p.sizes&&(p.sizes.medium||p.sizes.large||p.sizes.small);const src=sz?sz.mediaUrl:(p.thumbnailUrl||p.mediaUrl);if(!src)return'';const cap=esc((p.prunedCaption||p.caption||'').split('\n')[0].slice(0,140));const alt=esc(p.altText||cap||'Instagram-Post von @eleven.singen');
    return `<a class="igp fade" href="${esc(p.permalink)}" target="_blank" rel="noopener" style="transition-delay:${k*60}ms"><img src="${esc(src)}" alt="${alt}" loading="lazy" decoding="async"><span class="igd">${ago(p.timestamp)}</span>${p.mediaType==='VIDEO'?'<span class="igv">▶ Reel</span>':''}${cap?`<span class="igc">${cap}</span>`:''}</a>`}).join('');
   box.hidden=true;observeNew(row);bindHover()}catch(e){box.hidden=false}};
- let ok=false;try{ok=localStorage.getItem(KEY)==='1'}catch(e){}
- if(ok)load();else{box.hidden=false;btn.addEventListener('click',()=>{try{localStorage.setItem(KEY,'1')}catch(e){}load()})}
+ const C=window.ElevenConsent;let done=false;const go=()=>{if(done)return;done=true;load()};
+ if(C&&C.media())go();else{box.hidden=false;btn.addEventListener('click',()=>{if(C)C.allowMedia();else go()})}
+ if(C)C.on(st=>{if(st.media)go()});
 })();
 }
