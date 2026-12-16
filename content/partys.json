@@ -62,7 +62,7 @@
       "titel": "Ladies Night",
       "kategorie": "Ladies Night",
       "farbe": "orange",
-      "einlass": "23:00",
+      "einlass": "21:00",
       "flyer": "/assets/img/flyer-ladies-night-1812.webp",
       "zitat": "„Bis 1 Uhr geht der erste Shot aufs Haus.“",
       "extra": "Jede Frau, die bis 1 Uhr reinkommt, bekommt einen Shot gratis und ein Retro-Foto mit der alten Kamera.",
@@ -108,7 +108,7 @@
       "titel": "Ladies Night",
       "kategorie": "Ladies Night",
       "farbe": "orange",
-      "einlass": "23:00",
+      "einlass": "21:00",
       "flyer": "/assets/img/flyer-ladies-night.webp"
     }
   ]
