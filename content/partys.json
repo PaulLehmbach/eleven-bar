@@ -19,12 +19,15 @@
         "Hard Bounce",
         "Raw",
         "Hypnotic",
-        "Tek"
+        "Tek",
+        "Acid",
+        "Hardtrance",
+        "Schranz"
       ],
       "djs": [
         {
-          "name": "DYNAMIKE / LOST.DIR",
-          "info": "Best Sound & Vibe, Resident"
+          "name": "DYNAMIKE",
+          "info": "Best Sound & Vibe Resident"
         },
         {
           "name": "TCHNDVL",
@@ -32,27 +35,38 @@
         },
         {
           "name": "OBLITERA",
-          "info": "GP"
+          "info": "Göppingen"
         },
         {
           "name": "BAROPHIL",
-          "info": "local"
+          "info": "Köln"
         },
         {
           "name": "ANALYTICZ",
-          "info": "local"
+          "info": "Singen"
         },
         {
           "name": "CarmenOhneErbarmen",
-          "info": "GP"
+          "info": "Albstadt"
         },
         {
           "name": "MEXICO",
-          "info": "GP"
+          "info": "Stuttgart"
         }
       ],
       "countdown_text": "Sound und Licht von Best Sound & Vibe",
       "flyer": "/assets/img/flyer-sin-city-rave.webp"
+    },
+    {
+      "datum": "2026-12-18",
+      "titel": "Ladies Night",
+      "kategorie": "Ladies Night",
+      "farbe": "orange",
+      "einlass": "23:00",
+      "flyer": "/assets/img/flyer-ladies-night-1812.webp",
+      "zitat": "„Bis 1 Uhr geht der erste Shot aufs Haus.“",
+      "extra": "Jede Frau, die bis 1 Uhr reinkommt, bekommt einen Shot gratis und ein Retro-Foto mit der alten Kamera.",
+      "countdown_text": "Bis 1 Uhr: Gratis-Shot und Retro-Foto für alle Ladies"
     },
     {
       "datum": "2026-12-12",

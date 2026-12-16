@@ -9,6 +9,14 @@
       "ausschnitt": "mitte"
     },
     {
+      "titel": "Ladies Night",
+      "text": "Die Nacht für euch und eure Mädels. Bis 1 Uhr: Shot gratis und ein Retro-Foto mit der alten Kamera.",
+      "hinweis": "Nächster Termin: Fr 18.12.",
+      "farbe": "orange",
+      "flyer": "/assets/img/flyer-ladies-night-1812.webp",
+      "ausschnitt": "mitte"
+    },
+    {
       "titel": "Nikolaus Party",
       "text": "Mützen auf, Party-Hits an. DJ Cetin an den Decks, ab 22 Uhr geöffnet.",
       "hinweis": "Zuletzt: Sa 12.12.",
@@ -38,14 +46,6 @@
       "hinweis": "Zuletzt: Fr 20.11.",
       "farbe": "tuerkis",
       "flyer": "/assets/img/flyer-2000er-90er.webp",
-      "ausschnitt": "oben"
-    },
-    {
-      "titel": "Ladies Night",
-      "text": "Die Nacht für euch und eure Mädels. Beginn 23 Uhr.",
-      "hinweis": "Zuletzt: Sa 17.10.",
-      "farbe": "orange",
-      "flyer": "/assets/img/flyer-ladies-night.webp",
       "ausschnitt": "oben"
     }
   ]

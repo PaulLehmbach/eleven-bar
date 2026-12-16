@@ -1,6 +1,16 @@
 {
   "plakate": [
     {
+      "bild": "/assets/img/plakat-sin-city-lineup.webp",
+      "titel": "Sin City Rave – das Line-up, Sa 19.12.",
+      "bis": "2026-12-19"
+    },
+    {
+      "bild": "/assets/img/flyer-ladies-night-1812.webp",
+      "titel": "Ladies Night – Fr 18.12.",
+      "bis": "2026-12-18"
+    },
+    {
       "bild": "/assets/img/flyer-sin-city-rave.webp",
       "titel": "ELEVEN’s Sin City Rave – Sa 19.12.",
       "bis": "2026-12-19"
