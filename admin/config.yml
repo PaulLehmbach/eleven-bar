@@ -249,4 +249,4 @@ collections:
       label: Instagram-Feed (Behold Feed-ID oder Feed-Link)
       widget: string
       required: false
-      hint: Von behold.so, z. B. https://feeds.behold.so/AbC123xyz
+      hint: 'JSON-Feed-Link von behold.so, z. B. https://feeds.behold.so/AbC123xyz. Neue Posts erscheinen dann automatisch auf der Seite.'
